@@ -16,7 +16,7 @@
   <tr><th>擅长</th><td><kbd>Ctrl+C</kbd> <kbd>Ctrl+V</kbd> <kbd>Ctrl+Z</kbd> GPT帮我做！</td></tr>
   <tr><th>正在学习</th><td>如何学习</td></tr>
   <tr><th>精神状态</th><td>正常（自评）</td></tr>
-  <tr><th>大脑使用率</th><td>3%</td></tr>
+  <tr><th>大脑使用率</th><td><kbd>⚠数值过低无法显示⚠</kbd></td></tr>
 </table>
 <details>
 <summary>查看我的银行卡余额</summary>
