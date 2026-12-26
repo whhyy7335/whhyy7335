@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" aria-labelledby="title desc">
+  <title id="title">这个是我，whhyy7335</title>
+  <desc id="desc">箭头画歪了。一只眼睛离得很远的小白团先看了看箭头，再一点点挪到下面。</desc>
+  <defs>
+    <pattern id="squares" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26V0H26" stroke="#b7cee0" stroke-width="1.35" fill="none"/>
+    </pattern>
+    <pattern id="stripes" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <rect width="12" height="12" fill="#fdd66e"/><path d="M0 0v12" stroke="#fff3bd" stroke-width="7"/>
+    </pattern>
+    <path id="spark" d="M-2-17Q1-3 14-2Q1 2 2 17Q-1 3-14 3Q-3 0-2-17Z" fill="#ffdc52" stroke="#292629" stroke-width="3.4"/>
+  </defs>
+  <style>
+    .tour{animation:tour 9s infinite linear}
+    .step{animation:step 9s infinite ease-in-out}
+    .feet{animation:feet 9s infinite steps(1)}
+    .look{animation:look 9s infinite ease-in-out}
+    .blink{animation:blink 9s infinite}
+    .puzzled{opacity:0;animation:puzzled 9s infinite}
+    .happy{animation:happy 9s infinite}
+    .dash{opacity:0;animation:dash 9s infinite steps(1)}
+    @keyframes tour{
+      0%,28%{transform:translateX(177px)}
+      31%,33%{transform:translateX(155px)}
+      36%,38%{transform:translateX(120px)}
+      41%,43%{transform:translateX(91px)}
+      46%,48%{transform:translateX(59px)}
+      51%,53%{transform:translateX(22px)}
+      56%,83%{transform:translateX(0)}
+      86%{transform:translateX(-5px)}
+      91%{transform:translateX(185px)}
+      94%,100%{transform:translateX(177px)}
+    }
+    @keyframes step{
+      0%,13%,26%,28%,33%,38%,43%,48%,53%,58%,71%,83%,96%,100%{transform:rotate(0) translateY(0)}
+      16%,24%{transform:rotate(-7deg)}
+      30%,40%,50%{transform:translateY(-8px) rotate(-5deg)}
+      35%,45%,55%{transform:translateY(-7px) rotate(5deg)}
+      60%{transform:translateY(3px) scale(1.045,.96)}
+      63%{transform:translateY(-3px) rotate(-2deg)}
+      67%{transform:translateY(1px)}
+      86%{transform:rotate(6deg)}
+      90%{transform:rotate(-17deg)}
+      93%{transform:rotate(5deg)}
+    }
+    @keyframes feet{0%,28%,33%,38%,43%,48%,53%,57%,92%,100%{transform:scale(1,1)}
+      29%,39%,49%,86%,89%{transform:scale(1.38,.69) rotate(7deg)}
+      34%,44%,54%,88%,90%{transform:scale(1.38,.69) rotate(-7deg)}}
+    @keyframes look{0%,9%,60%,82%,96%,100%{transform:translate(0,0)}
+      11%,26%{transform:translate(-11px,-7px)}
+      29%,56%{transform:translate(-8px,0)}
+      84%,93%{transform:translate(10px,0)}}
+    @keyframes blink{0%,5%,7%,23%,25%,64%,66%,74%,76%,100%{transform:scaleY(1)}
+      6%,24%,65%,75%{transform:scaleY(.08)}}
+    @keyframes puzzled{0%,13%,27%,100%{opacity:0}15%,25%{opacity:1}}
+    @keyframes happy{0%,57%,80%,100%{opacity:0}59%,78%{opacity:1}}
+    @keyframes dash{0%,32%,58%,86%,92%,100%{opacity:0}34%,44%,54%,88%{opacity:1}38%,48%,56%,91%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.tour,.step,.feet,.look,.blink,.puzzled,.happy,.dash{animation:none}}
+  </style>
+  <rect width="960" height="304" fill="#fffdf3"/>
+  <rect width="960" height="304" fill="url(#squares)"/>
+  <path d="M41 0 39 304" stroke="#edb5ab" stroke-width="2" opacity=".72"/>
+  <g fill="#ebe8df" stroke="#dfdbd3" stroke-width="1.8">
+    <circle cx="18" cy="45" r="6"/><circle cx="18" cy="151" r="6"/><circle cx="18" cy="259" r="6"/>
+  </g>
+  <path d="M46 9 158-12 160-7 164-2 162 2 166 10 52 33 53 28 49 23 51 17Z" fill="url(#stripes)" opacity=".88"/>
+  <g fill="none" stroke="#282528" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Four hand-lettered characters, each with its own baseline. -->
+    <path d="M95 158Q207 148 277 147T418 141L415 161Q268 164 94 179Z" fill="#ffe15d" stroke="none" opacity=".86"/>
+    <g stroke-width="7.6">
+      <g transform="translate(92 87) rotate(-8)">
+        <path d="M8 7 17 16M3 35Q20 31 21 33L14 59 9 65M4 71Q16 56 33 66T75 77L82 76"/>
+        <path d="M47 2 51 11M29 22Q50 18 74 19M64 25Q55 45 33 58M37 29 70 57"/>
+      </g>
+      <g transform="translate(184 82) rotate(4)">
+        <path d="M2 40Q23 24 35 1Q50 24 73 33M36 34Q34 48 37 76"/>
+      </g>
+      <g transform="translate(270 79) rotate(-5)">
+        <path d="M15 3 17 31M17 5Q35 2 60 3L58 30 17 31M20 18 56 16M1 43Q29 40 73 40M38 43 37 68M38 56 59 53M19 51Q16 65 3 77M16 59Q32 76 75 76"/>
+      </g>
+      <g transform="translate(355 67) rotate(4)">
+        <path d="M35 5 8 14M5 33Q42 27 76 26M25 12Q23 34 27 70Q28 78 15 72M4 58 40 42M46 1Q45 51 72 73L78 61M69 36Q57 58 39 69M59 6 68 14"/>
+      </g>
+    </g>
+    <g transform="translate(135 197) rotate(-3)" stroke="#295ebe" stroke-width="5.5">
+      <path d="M0 6Q2 44 14 13Q20 40 26 4M35-5 34 27Q43 0 50 9Q54 14 53 26M64-7 63 27Q78-6 81 13L82 26M92 7Q93 34 110 11L113 6Q111 41 98 46Q89 48 94 39L111 26M121 8Q123 36 139 10L142 5Q141 38 126 45Q117 47 122 39L139 28"/>
+      <path d="M152 0 175-1 160 30M155 15 172 14M185 2Q198-4 203 2Q205 8 191 13Q204 11 205 20Q205 31 185 28M215 3Q230-4 233 2Q236 7 222 13Q236 12 235 21Q234 30 214 29M267-1 248 1 246 13Q269 6 266 21Q262 32 245 28"/>
+    </g>
+    <path d="M449 113Q480 65 514 65C542 64 535 103 516 92C501 83 524 43 563 47Q590 50 602 82M578 74 604 84 614 56" stroke="#e94d3d" stroke-width="7"/>
+    <path d="M451 114Q479 68 509 68M548 51Q581 39 602 80" stroke="#ef503e" stroke-width="2.6"/>
+    <use href="#spark" transform="translate(78 210) rotate(-9) scale(.85)"/>
+    <use href="#spark" transform="translate(402 40) rotate(12) scale(.74)"/>
+    <path stroke="#3372cf" stroke-width="4.5" d="M77 68 66 59M89 57 87 42M101 59 110 48"/>
+    <g transform="translate(615 183)">
+      <g class="tour">
+        <path d="M-94 77Q-21 68 83 75L55 80 93 84Q39 91-65 86L-52 83-85 81Z" stroke="none" fill="#94a7b7" opacity=".34"/>
+        <g class="dash" stroke-width="4" stroke="#8593a0">
+          <path d="M97 36 125 33M100 50 112 50M102 20 116 16"/>
+        </g>
+        <g class="step" stroke-width="5.5">
+          <g transform="translate(0 55)">
+            <g class="feet" fill="white">
+              <path d="M-47-9Q-54 6-54 18C-54 28-34 24-30 19L-25-4M26-2 32 20Q39 25 53 21L48-10"/>
+            </g>
+          </g>
+          <path d="M-8-57C-27-71-15-86-11-71Q-8-65-10-57Q-7-79 3-76Q10-71-7-59" stroke-width="4.8"/>
+          <path d="M-8-60C17-63 53-55 66-32C76-18 76-7 80 5Q103 23 89 34Q83 38 76 30C75 53 51 61 17 60Q-17 64-47 59Q-76 56-77 31C-99 47-102 24-83 10Q-84-12-72-26C-60-51-37-58-8-60Z" fill="#fff"/>
+          <path d="M-77 30  -75 23M76 29 74 23" stroke-width="4.2"/>
+          <g class="look">
+            <path d="M-67 9-70 14M-58 9-61 15M-50 10-52 15M49 10 46 16M58 10 56 16M66 10 64 15" stroke="#ff9a91" stroke-width="4"/>
+            <g transform="translate(0 -5)">
+              <g class="blink" stroke="none" fill="#231f22">
+                <path d="M-61-7Q-53-9-53-1Q-52 7-59 7Q-66 8-65-2Q-65-6-61-7M56-6Q64-10 64 0Q64 8 57 7Q51 6 52-1Q53-6 56-6"/>
+              </g>
+            </g>
+            <path d="M-6 4 1 5 7 4" stroke-width="4.8"/>
+          </g>
+        </g>
+        <g class="puzzled" transform="translate(87 -81) rotate(15)" stroke-width="6.4" stroke="#275CC0">
+          <path d="M-12-5C-12-25 20-23 13-7Q11-3 4 0Q0 2 1 9M1 22 1 23"/>
+        </g>
+        <g class="happy">
+          <use href="#spark" transform="translate(104 -41) rotate(6)"/>
+          <path d="M-96-26-115-31M-85-43-95-60M-64-59-64-75" stroke="#ffb325" stroke-width="5"/>
+        </g>
+      </g>
+    </g>
+    <!-- A little margin doodle. -->
+    <g stroke-width="3.2" transform="translate(913 248) rotate(11)">
+      <path fill="#ffaf8e" d="M-2-10Q-14-28-19-17Q-26-10-14-4Q-29 6-17 11Q-11 15-5 6Q-1 19 9 11Q15 5 8-3Q22-8 15-17Q9-24-2-10Z"/>
+      <path fill="#ffdf50" d="M-9-2Q-8-11 0-9Q8-8 6-1Q4 6-3 5Q-10 4-9-2Z"/>
+      <path d="M-1 15 -1 38Q-7 24-19 28Q-16 37-2 40M-1 38Q3 22 14 25Q11 36-1 38"/>
+    </g>
+  </g>
+</svg>

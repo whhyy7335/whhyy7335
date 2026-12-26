@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 236" width="244" height="236">
+  <title>小白团举着「别点！」的牌子，箭头却指向旁边的按钮</title>
+  <style>
+    .board{transform-origin:129px 135px;transform:rotate(5deg);animation:wobble 4.5s infinite}
+    .eyes{transform-origin:126px 60px;animation:side 4.5s infinite}
+    @keyframes wobble{0%,55%,78%,100%{transform:rotate(5deg)}60%,70%{transform:rotate(-4deg)}65%,75%{transform:rotate(9deg)}}
+    @keyframes side{0%,10%,51%,54%,95%,100%{transform:translateX(-4px)}15%,45%,87%{transform:translateX(5px)}52%{transform:scaleY(.04)}}
+    @media(prefers-reduced-motion:reduce){.board,.eyes{animation:none}}
+  </style>
+  <g stroke-linejoin="round" stroke-linecap="round" stroke="#252125" stroke-width="4.5" fill="#fff">
+    <path d="M126 32Q105 7 122 14L127 28Q134 4 141 16L129 30M69 168Q61 188 73 188L84 183 86 169M151 170 154 186Q174 192 169 169"/>
+    <path d="M47 119C45 39 82 29 127 28Q201 25 201 120Z"/>
+    <g class="eyes" fill="#252125" stroke="none">
+      <ellipse cx="78" cy="60" rx="5" ry="6.4"/><ellipse cx="165" cy="60" rx="5.4" ry="6"/>
+      <path fill="none" stroke="#252125" stroke-width="4" d="m117 64 9 1"/>
+    </g>
+    <path d="m65 71-2 5m10-5-2 6m99-7-3 5m11-5-3 6" stroke="#ff9186" stroke-width="3.5"/>
+    <g class="board">
+      <path d="M32 79Q116 82 216 75L211 175 28 173Z" fill="none" stroke="#fff" stroke-width="11"/>
+      <path d="M32 79Q116 82 216 75L211 175 28 173Z" fill="#ffeb9a"/>
+      <path d="M39 87Q77 87 97 86M126 166 201 167" stroke="#efc85c" stroke-width="3"/>
+      <path d="M47 84C42 67 69 65 69 83C70 100 46 102 47 84M177 81C177 65 202 63 201 81C203 98 177 100 177 81"/>
+      <g stroke="#e04934" stroke-width="5.5" fill="none">
+        <path d="m59 103 1 17 19-1 1-17-21 1m9 18Q67 143 55 152m12-19 15-1-2 20-8-3m20-42-1 31m11-40-1 54-9-3"/>
+        <path d="m137 98 1 18m1-11 20-2m-37 16 33-2-1 17-32 1v-16m-2 25-5 8m18-8 1 7m12-7 2 7m10-8 5 7"/>
+        <path d="m185 103-6 33m-2 13-1 2" stroke-width="8"/>
+      </g>
+    </g>
+    <path d="M184 196Q178 223 133 217Q108 213 106 200C104 186 126 184 121 199Q117 217 76 215L11 213M32 198 10 213 28 228" fill="none" stroke="#ee5948" stroke-width="5"/>
+    <path d="M24 47 11 37M36 38 29 21M215 40 227 29M220 53 237 49" fill="none" stroke="#f4ac22" stroke-width="5"/>
+  </g>
+</svg>

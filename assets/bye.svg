@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 137" width="960" height="137">
+  <title>你怎么还在？一只鸭子路过。小白团从角落里探出脑袋。</title>
+  <defs>
+    <pattern id="squares" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0H26" stroke="#b7cee0" stroke-width="1.35" fill="none"/></pattern>
+  </defs>
+  <style>
+    .peek{animation:peek 6s ease-in-out infinite}
+    .duck{animation:duck 10s linear infinite}
+    .legs{animation:legs .4s steps(1) infinite}
+    .bob{animation:bob .4s infinite alternate}
+    @keyframes peek{0%,58%,100%{transform:translateY(0)}65%,73%{transform:translateY(44px)}76%,84%{transform:translateY(72px)}90%{transform:translateY(-6px)}}
+    @keyframes duck{0%{transform:translateX(-118px)}24%,36%{transform:translateX(109px)}86%,100%{transform:translateX(960px)}}
+    @keyframes legs{50%{transform:scaleX(-1)}}
+    @keyframes bob{from{transform:translateY(1px) rotate(-4deg)}to{transform:translateY(-2px) rotate(5deg)}}
+    @media(prefers-reduced-motion:reduce){.peek,.duck,.legs,.bob{animation:none}}
+  </style>
+  <rect width="960" height="137" fill="#fffdf3"/>
+  <rect width="960" height="137" fill="url(#squares)"/>
+  <path d="M41 0 39 137" stroke="#edb5ab" stroke-width="2"/>
+  <circle cx="18" cy="68" r="6" fill="#ebe8df" stroke="#dfdbd3" stroke-width="1.8"/>
+  <g stroke-linejoin="round" stroke-linecap="round" stroke="#282528" stroke-width="5" fill="none">
+    <g transform="translate(280 30) rotate(-2)">
+      <path d="M1 30 17 5M10 21 9 54M22 22 31 3M27 14 53 13 50 22M37 22 36 53 29 51M24 29 18 42M46 29 53 41"/>
+      <path d="M68 19 79 3M74 11 111 10M85 12 85 31M86 20 103 19M86 29 108 28M70 39 65 48M78 37Q76 58 102 51L103 46M88 37 92 40M106 36 114 44"/>
+      <path d="M137 19 153 4M166 8Q143 37 131 44L174 40M165 30 181 49"/>
+      <path d="M192 10 200 16M190 27 200 25 195 44M188 50Q195 41 212 48T243 51M207 9 239 7M228 9Q218 24 207 31M222 19 222 42M230 22 242 29"/>
+      <path d="M257 15 306 13M281 2Q271 25 253 35M266 28 266 54M277 31 302 30M290 21 289 49M273 50 306 50"/>
+      <path d="M324 17C321 0 354 0 347 19C343 29 330 21 333 36M333 49 333 50" stroke="#ed5541" stroke-width="7"/>
+      <path d="M21 66Q155 53 308 68" stroke="#fbcf41" stroke-width="6"/>
+    </g>
+    <g class="peek">
+      <path d="M824 65Q804 24 824 41L828 62Q841 30 846 43L830 63"/>
+      <path d="M742 153Q740 55 826 60Q910 56 915 152Z" fill="white"/>
+      <path d="M765 108 765 111M880 108 880 111" stroke-width="11"/>
+      <path d="m816 117 11 1"/>
+      <path d="m762 123-3 5m12-4-3 5m110-6-3 5m13-4-3 5" stroke="#ff9389" stroke-width="4"/>
+      <path d="M730 81 717 73M746 60 741 46M907 66 918 50" stroke="#3490d2"/>
+    </g>
+    <g transform="translate(79 102)" stroke-width="3.5">
+      <g class="duck">
+        <g class="legs" stroke="#ee8120" stroke-width="4"><path d="m-6 18-6 11-6-2M4 19l9 9h5"/></g>
+        <g class="bob">
+          <path d="M20-21Q42-20 36-13L22-11Z" fill="#ff9c26"/>
+          <path d="M-4-4C-12-30 14-40 24-24Q30-15 19-6C26 11 14 23-4 21Q-24 21-29 0L-20 3-22-7Z" fill="#ffdb4f"/>
+          <circle cx="15" cy="-18" r="2.8" fill="#252125" stroke="none"/>
+          <path d="M-14 3Q-9 14 2 7" stroke="#eaa335"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

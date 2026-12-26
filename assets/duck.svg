@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="86" viewBox="0 0 320 86">
+  <title>一只黄鸭子在这里走来走去，怎么也走不出屏幕</title>
+  <style>
+    .walk{animation:walk 6.8s linear infinite}
+    .bob{animation:bob .32s ease-in-out infinite alternate}
+    .legs{animation:legs .32s steps(1) infinite}
+    @keyframes walk{0%,6%{transform:translateX(-114px)}41%,48%{transform:translateX(114px)}49%,56%{transform:translateX(114px) scaleX(-1)}91%,99%{transform:translateX(-114px) scaleX(-1)}100%{transform:translateX(-114px)}}
+    @keyframes bob{from{transform:translateY(1px) rotate(3deg)}to{transform:translateY(-3px) rotate(-5deg)}}
+    @keyframes legs{0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+    @media(prefers-reduced-motion:reduce){.walk,.bob,.legs{animation:none}}
+  </style>
+  <g transform="translate(160 42)" stroke-linejoin="round" stroke-linecap="round" stroke="#282328" stroke-width="3.6" fill="none">
+    <g class="walk">
+      <path d="M-30 34 24 34-11 38" opacity=".42" stroke="#8e99a3"/>
+      <g class="legs" stroke="#f08c29" stroke-width="4">
+        <path d="M-6 17-11 30-18 29M5 17 10 32 18 32"/>
+      </g>
+      <g class="bob">
+        <path d="M20-23Q34-24 38-18Q36-12 21-12Z" fill="#ff952f"/>
+        <path d="M-3-6C-13-32 13-44 24-29Q34-13 19-6C26 12 15 26-6 24Q-27 23-31 1L-21 4-24-8Z" fill="#ffdf55"/>
+        <path d="M-17 6Q-12 18 2 9" stroke="#e79f29"/>
+        <circle cx="16" cy="-22" r="2.8" fill="#282328" stroke-width="1"/>
+        <path d="m10-14-5 1" stroke="#ff9970"/>
+      </g>
+    </g>
+  </g>
+</svg>
