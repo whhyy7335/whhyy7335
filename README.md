@@ -60,10 +60,6 @@
 <details>
 <summary><img src="assets/danger.svg" width="28" align="absmiddle" alt="">　<strong>请不要点击这里</strong></summary>
 <blockquote>？<br>你这个人怎么回事。</blockquote>
-<details>
-<summary>对不起</summary>
-<blockquote>没事，我放在这里就是想让你点的。</blockquote>
-</details>
 </details>
 
 <br clear="all">
