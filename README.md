@@ -1,12 +1,10 @@
-<img src="assets/me.svg" width="100%" alt="这个是我，whhyy7335。箭头画歪了，我自己往左边挪了挪。">
+<img src="assets/me.svg" width="100%" alt="这个是我，whhyy7335。">
 
 <p align="center">
   你好，我是 <strong>whhyy7335</strong>。<br>
   我会一点点编程，有时候也不会。<br>
   很高兴认识你，虽然我不知道你是谁。
 </p>
-
-<img align="right" width="27%" src="assets/warning.svg" alt="别点！">
 
 <details>
 <summary><img src="assets/id.svg" width="28" align="absmiddle" alt="">　<strong>查看我的个人资料</strong></summary>
@@ -58,19 +56,21 @@
 </details>
 
 <details>
-<summary><img src="assets/danger.svg" width="28" align="absmiddle" alt="">　<strong>请不要点击这里</strong></summary>
+<summary><img src="assets/danger.svg" width="28" align="absmiddle" alt="">　<strong>请不要点击这里</strong> <img src="assets/warning.svg" width="32%" align="absmiddle" alt="别点！"></summary>
 <blockquote>？<br>你这个人怎么回事。</blockquote>
+<details>
+<summary>对不起</summary>
+<blockquote>我故意的。</blockquote>
 </details>
-
-<br clear="all">
+</details>
 
 <h3>下面是我写的一些东西</h3>
 
 <p><img src="assets/block.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/createful-web"><strong>创见 CREATEFUL</strong></a>　给方块人做了个网站。</p>
 <p><img src="assets/display.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/notchprompt-win"><strong>NotchPrompt Win</strong></a>　因为我记不住台词。</p>
 <p><img src="assets/books.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/shiyue-library"><strong>拾页图书馆</strong></a>　查查谁借走了我的书。</p>
-<p><img src="assets/calendar.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/alice-calendar"><strong>白艾莉月历</strong></a>　经过计算，一年有十二个月。</p>
+<p><img src="assets/calendar.svg" width="28" align="absmiddle" alt="">　<a href=""><strong>月历</strong></a>　经过计算，一年有十二个月。</p>
 
-<img src="assets/bye.svg" width="100%" alt="你怎么还在？小白团探出头，一只鸭子从旁边走过。">
+<img src="assets/bye.svg" width="100%" alt="你怎么还在？">
 
 <p align="center">我本来没打算写到这里的。<br>那就祝你今天开心吧。</p>
