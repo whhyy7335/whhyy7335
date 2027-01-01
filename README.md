@@ -68,8 +68,7 @@
 
 <p><img src="assets/block.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/createful-web"><strong>创见 CREATEFUL</strong></a>　给方块人做了个网站。</p>
 <p><img src="assets/display.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/notchprompt-win"><strong>NotchPrompt Win</strong></a>　因为我记不住台词。</p>
-<p><img src="assets/books.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/shiyue-library"><strong>拾页图书馆</strong></a>　查查谁借走了我的书。</p>
-<p><img src="assets/calendar.svg" width="28" align="absmiddle" alt="">　<a href=""><strong>月历</strong></a>　经过计算，一年有十二个月。</p>
+<p><img src="assets/calendar.svg" width="28" align="absmiddle" alt="">　<a href="https://github.com/whhyy7335/calendar-studio-play"><strong>月历</strong></a>　经过计算，一年有十二个月。</p>
 
 <img src="assets/bye.svg" width="100%" alt="你怎么还在？">
 
